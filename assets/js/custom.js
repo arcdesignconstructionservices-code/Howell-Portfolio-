@@ -96,7 +96,7 @@ const howell = {
   name: "Howell S. Valeros",
   role: "AI Automation Developer",
   stack: ["TypeScript", "React", "SQL", "PostgreSQL"],
-  location: "Pasig City, PH",
+  location: "Quezon City, Metro Manila",
   available: true,
 };
 
