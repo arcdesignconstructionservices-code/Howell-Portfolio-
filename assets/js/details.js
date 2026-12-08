@@ -6,7 +6,7 @@
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
   document.title = w.name + ' — Howell Valeros';
-  $('#dHead').textContent = w.name; $('#dHeadKind').textContent = w.kind; $('#dCrumb').textContent = w.name;
+  $('#dHead').textContent = w.name; $('#dHeadKind').textContent = w.kind; 
   $('#dKind').textContent = w.type === 'client' ? 'Client work' : w.type === 'site' ? 'Website' : 'Platform';
   $('#dTag').innerHTML = '<i class="bi ' + (w.type === 'client' ? 'bi-briefcase' : w.type === 'site' ? 'bi-globe2' : 'bi-layers') + '"></i> ' + esc(w.kind);
   $('#dStatus').innerHTML = /in progress|in development/i.test(w.kind + ' ' + w.points.join(' ')) ? '<span class="pd-live"><i></i> In progress</span>' : '<span class="pd-live on"><i></i> Live</span>';
@@ -36,6 +36,4 @@
   const p = WORKS[(idx + WORKS.length - 1) % WORKS.length], n = WORKS[(idx + 1) % WORKS.length];
   const card = (x, dir) => '<a class="pd-nav-' + dir + '" href="portfolio-details.html?w=' + x.slug + '"><small>' + (dir === 'prev' ? '<i class="bi bi-arrow-left"></i> Previous' : 'Next <i class="bi bi-arrow-right"></i>') + '</small><b>' + esc(x.name) + '</b><span>' + esc(x.kind) + '</span></a>';
   $('#dNav').innerHTML = card(p, 'prev') + card(n, 'next');
-
-  document.querySelectorAll('#year').forEach(e => e.textContent = new Date().getFullYear());
 })();

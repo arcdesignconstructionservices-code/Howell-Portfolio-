@@ -7,5 +7,5 @@ Open `index.html`, or: `npx serve .`
 
 ## Customize
 - Works: `assets/js/works.js` (details pages read from it); cover images are in `assets/img/portfolio/`
-- Contact email: `CONTACT_EMAIL` in `assets/js/custom.js`
+- Contact email: `howellsayson@gmail.com` in `index.html` and `assets/js/site.js`
 - Photo: `assets/img/howell.jpeg`

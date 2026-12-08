@@ -3,851 +3,241 @@
 
 <head>
   <meta charset="utf-8">
-  <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Howell Valeros — AI Automation Developer</title>
-  <meta content="Portfolio of Howell Valeros, a full-stack developer in Quezon City, Metro Manila: WordPress sites, internal web platforms and automated data pipelines." name="description">
-  <meta content="Howell Valeros, portfolio, full-stack developer, AI, WordPress, React, PostgreSQL" name="keywords">
-
-  <!-- Favicons -->
+  <meta name="description" content="Portfolio of Howell Valeros, an AI automation developer in Quezon City, Metro Manila: automation, internal web platforms and data pipelines.">
+  <meta name="theme-color" content="#02060c">
   <link rel="icon" href="data:,">
-
-  <!-- Fonts -->
+  <script>document.documentElement.classList.add('js')</script>
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-  <link href="assets/css/custom.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/site.css" rel="stylesheet">
 </head>
 
-<body class="index-page">
+<body>
 
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <a href="index.html#hero" class="brand-row" aria-label="Howell Valeros home">
-      <svg viewBox="0 0 120 52" class="hv-logo" aria-hidden="true">
+  <header class="top">
+    <a class="logo" href="#home" aria-label="Howell Valeros, home">
+      <svg viewBox="0 0 108 52" aria-hidden="true">
         <path d="M4 6h9v15h15V6h9v40h-9V30H13v16H4z" fill="#fff"/>
-        <path d="M44 6h11l11 27L77 6h11L72 46H60z" fill="url(#hvg)"/>
-        <path d="M96 20l8 9 14-17" fill="none" stroke="#5cc6f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="translate(-14 4)"/>
-        <defs><linearGradient id="hvg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fd3f7"/><stop offset="1" stop-color="#149ddd"/></linearGradient></defs>
+        <path d="M44 6h11l11 27L77 6h11L72 46H60z" fill="#149ddd"/>
+        <path d="M82 24l8 9 14-17" fill="none" stroke="#5cc6f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <span class="brand-div"></span>
-      <span class="brand-text"><b>Howell Valeros</b><small>PORTFOLIO</small></span>
     </a>
-
-    <div class="profile-row">
-      <div class="profile-img">
-        <div class="avatar"><img src="assets/img/howell.jpeg" alt="Howell Valeros"></div>
-        <span class="online" aria-hidden="true"></span>
-      </div>
-      <div class="profile-info">
-        <a href="index.html" class="logo"><h1 class="sitename">Howell Valeros</h1></a>
-        <p class="side-role">AI Automation Developer</p>
-        <span class="role-line"></span>
-        <p class="side-status"><i></i> Open to Projects</p>
-      </div>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house-door navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-folder2 navicon"></i> Portfolio</a></li>
-        <li><a href="#services"><i class="bi bi-gear navicon"></i> Services</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
-    <a href="#clients" class="side-client" id="sideClient">
-      <i class="bi bi-briefcase"></i>
-      <span><strong>Client Work</strong><small>ARC+ Design &amp; Construction</small></span>
-      <i class="bi bi-arrow-right"></i>
-    </a>
-
-    <div class="side-foot">
-      <div class="side-pitch"><i class="bi bi-send"></i><div><strong>Let's work together</strong><span>Bring your ideas to life.</span></div></div>
-      <a href="#contact" class="side-cta"><i class="bi bi-envelope"></i> Contact Me <i class="bi bi-arrow-right"></i></a>
-      <div class="side-meta">
-        <span class="side-loc"><i class="bi bi-geo-alt"></i> Quezon City, Metro Manila</span>
-        <div class="side-social"><a href="mailto:howellsayson@gmail.com" aria-label="Email Howell"><i class="bi bi-envelope-fill"></i></a></div>
-      </div>
+    <div class="top-right">
+      <a class="top-link" href="assets/Howell-Valeros-CV.pdf" download="Howell-Valeros-CV.pdf">Download CV</a>
+      <a class="top-link" href="#contact">Contact</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><small>Menu</small></button>
     </div>
   </header>
 
-  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light or dark theme"><i class="bi bi-sun-fill"></i><i class="bi bi-moon-stars-fill"></i><span></span></button>
+  <nav class="menu" id="menu" aria-label="Sections">
+    <a href="#home"><small>00</small>Home</a>
+    <a href="#about"><small>01</small>The Person</a>
+    <a href="#resume"><small>02</small>Experience</a>
+    <a href="#portfolio"><small>03</small>The Work</a>
+    <a href="#clients"><small>04</small>Client Work</a>
+    <a href="#services"><small>05</small>Services</a>
+    <a href="#contact"><small>06</small>Contact</a>
+  </nav>
 
-  <main class="main">
+  <main>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background cutout">
+    <!-- Opening: scrolling raises a tower, one floor per project -->
+    <section id="home" class="build">
+      <div class="bd-stage">
+        <canvas aria-hidden="true"></canvas>
 
-      <div class="hero-bg" aria-hidden="true">
-        <i class="bld b1"></i><i class="bld b2"></i><i class="bld b3"></i><i class="bld b4"></i>
-        <i class="stripe s1"></i><i class="stripe s2"></i><i class="stripe s3"></i>
-      </div>
-      <canvas class="hero-fx" aria-hidden="true"></canvas>
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="person-wrap"><img class="hero-person" src="assets/img/howell-cutout.webp" alt="Howell Valeros" width="1536" height="1536"></div>
-
-      <div class="hero-inner">
-        <p class="welcome"><span></span>Welcome to my Portfolio</p>
-        <h2 class="hello">Hello, I'm<strong>Howell <em>Valeros</em></strong></h2>
-        <p class="roles">AI Automation Developer <i>|</i> <span>Web Developer</span></p>
-        <p class="tagline">Turning data, automation, and technology<br>into smart solutions for a more efficient tomorrow.</p>
-
-        <div class="hero-cta">
-          <a class="btn-main" href="#portfolio"><i class="bi bi-code-slash"></i> View My Work <i class="bi bi-arrow-right"></i></a>
-          <a class="btn-main btn-outline" href="assets/Howell-Valeros-CV.pdf" download="Howell-Valeros-CV.pdf"><i class="bi bi-download"></i> Download CV</a>
-        </div>
-
-        <ul class="tech-bar">
-          <li><svg viewBox="0 0 32 32"><path d="M5 8c0 2.4 4.9 4.4 11 4.4S27 10.4 27 8s-4.9-4.4-11-4.4S5 5.6 5 8z" fill="#7cc4ff"/><path d="M5 8v16c0 2.4 4.9 4.4 11 4.4s11-2 11-4.4V8c0 2.4-4.9 4.4-11 4.4S5 10.4 5 8z" fill="#2a7fd6"/><text x="16" y="24" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" font-family="Arial">S</text></svg>SQL</li>
-          <li><svg viewBox="0 0 32 32"><path d="M15.5 3C10.5 3 11 5.2 11 5.2V8h4.6v1H8.4S5 8.6 5 15.2s3 6.3 3 6.3h2v-3s-.1-3 3-3h5s2.9.05 2.9-2.8V6.2S21.5 3 15.5 3z" fill="#3b78b5"/><path d="M16.5 29c5 0 4.5-2.2 4.5-2.2V24h-4.6v-1h7.2S27 23.4 27 16.8s-3-6.3-3-6.3h-2v3s.1 3-3 3h-5s-2.9-.05-2.9 2.8v5.5S10.5 29 16.5 29z" fill="#ffd43b"/></svg>Python</li>
-          <li><svg viewBox="0 0 32 32" fill="none" stroke="#61dafb" stroke-width="1.6"><ellipse cx="16" cy="16" rx="13" ry="5"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(120 16 16)"/><circle cx="16" cy="16" r="2.3" fill="#61dafb" stroke="none"/></svg>React</li>
-          <li class="more" id="techMore" role="button" tabindex="0" aria-expanded="false" aria-controls="techExtra"><i class="bi bi-plus"></i> More</li>
-        </ul>
-        <ul class="tech-extra" id="techExtra">
-          <li><i class="bi bi-filetype-html"></i>HTML</li>
-          <li><i class="bi bi-filetype-css"></i>CSS</li>
-          <li><i class="bi bi-filetype-js"></i>JavaScript</li>
-          <li><i class="bi bi-braces"></i>TypeScript</li>
-          <li><i class="bi bi-database-fill"></i>PostgreSQL</li>
-          <li><i class="bi bi-wordpress"></i>WordPress</li>
-          <li><i class="bi bi-github"></i>GitHub</li>
-          <li><i class="bi bi-cloud-fill"></i>Railway</li>
-          <li><i class="bi bi-ui-checks-grid"></i>Zoho</li>
-          <li><i class="bi bi-hdd-network"></i>Hostinger</li>
-        </ul>
-
-        <ul class="hero-stats">
-          <li><i class="bi bi-briefcase-fill"></i><div><strong><b data-to="1">0</b>+</strong><span>Year Experience</span></div></li>
-          <li><i class="bi bi-bar-chart-fill"></i><div><strong><b data-to="5">0</b>+</strong><span>Projects Completed</span></div></li>
-          <li><i class="bi bi-hand-thumbs-up-fill"></i><div><strong><b data-to="100">0</b>%</strong><span>Dedication</span></div></li>
-          <li><i class="bi bi-star"></i><div class="learn"><strong>Always Learning</strong><span>to Grow Further</span></div></li>
-        </ul>
-      </div>
-
-      <p class="script-note" aria-hidden="true">Build. Analyze.<br>Innovate.<svg viewBox="0 0 160 12"><path d="M2 8 C 40 2, 100 2, 158 6" stroke="#149ddd" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></p>
-
-    </section><!-- /Hero Section -->
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-        <p>Full-stack developer with hands-on experience in web application development, database administration and data automation.</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <div class="code-win" aria-label="Animated code editor">
-              <div class="code-bar"><i></i><i></i><i></i><span id="codeFile">howell.ts</span></div>
-              <pre class="code-body"><code id="codeOut"></code><span class="code-caret"></span></pre>
-              <div class="code-status"><span><i class="bi bi-circle-fill"></i> Running</span><span id="codeLang">TypeScript</span></div>
-            </div>
-          </div>
-          <div class="col-lg-8 content">
-            <h2>AI Automation &amp; Full-stack Developer.</h2>
-            <p class="fst-italic py-3">
-              I build AI-assisted automation and web platforms, with proficiency in TypeScript, React, SQL and PostgreSQL.
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Name:</strong> <span>Howell S. Valeros</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Quezon City, Metro Manila</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>howellsayson@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span><a href="tel:+639318002681">0931 800 2681</a> / <a href="tel:+639949583123">0994 958 3123</a></span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Role:</strong> <span>AI Automation Developer</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Eng. Technology, Computer Engineering</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
-                </ul>
+        <div class="bd-ch hero on" data-from="0" data-to="0.07">
+          <p class="over">AI Automation Developer</p>
+          <h1>Howell Valeros</h1>
+          <div class="hero-row">
+            <p class="hint"><b>Scroll down</b>to raise the tower</p>
+            <div>
+              <p class="lead">I build AI automation and web platforms that take repetitive work off a team. Every floor of this tower is something I have built.</p>
+              <div class="actions">
+                <a class="btn" href="#portfolio">View my work <i class="bi bi-arrow-right"></i></a>
+                <a class="btn ghost" href="assets/Howell-Valeros-CV.pdf" download="Howell-Valeros-CV.pdf">Download CV <i class="bi bi-download"></i></a>
               </div>
             </div>
-            <p class="py-3">
-              I build websites, manage databases and engineer automated data pipelines using modern AI-assisted development tools. I create and maintain websites and build the full-stack platforms that dispatch teams use every day.
-            </p>
-            <p class="pb-3">
-              My work covers the whole stack: React and TypeScript on the front end, SQL and PostgreSQL for data, and deployment on platforms like Railway and Hostinger. I have shipped six full-stack platforms, two WordPress websites and a single sign-on gateway, and I use AI to speed up development, automate repetitive tasks and keep data clean and reliable.
-            </p>
           </div>
         </div>
 
-      </div>
-
-    </section><!-- /About Section -->
-
-    <!-- Stats Section -->
-    <section id="stats" class="stats section">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-layers"></i>
-              <span data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Platforms</strong> <span>built for daily operations</span></p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-wordpress"></i>
-              <span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>WordPress Sites</strong> <span>launched and live</span></p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-shield-lock"></i>
-              <span data-purecounter-start="0" data-purecounter-end="1" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>SSO Gateway</strong> <span>connecting every tool</span></p>
-            </div>
-          </div>
-
+        <div class="bd-ch side right" data-from="0.085" data-to="0.165">
+          <h2><small>The</small>Foundation</h2>
+          <p>TypeScript and React on top, SQL and PostgreSQL underneath, shipped through GitHub and Railway.</p>
         </div>
 
-      </div>
+        <article class="bd-card">
+          <span class="bd-floor"></span>
+          <img src="data:," alt="">
+          <small></small>
+          <h3></h3>
+          <p></p>
+          <a class="btn" href="#portfolio">View details <i class="bi bi-arrow-right"></i></a>
+        </article>
 
-    </section><!-- /Stats Section -->
+        <div class="bd-ch high center" data-from="0.69" data-to="0.795">
+          <h2><small>The</small>Screens</h2>
+          <p>Tools built for ARC+ Design and Construction.</p>
+        </div>
+        <div class="bd-strip" aria-hidden="true"><div></div></div>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills section light-background">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Skills</h2>
-        <p>Technical: WordPress, GitHub, Railway, Visual Studio Code, Lovable, TypeScript, JavaScript, React, HTML/CSS, SQL, PostgreSQL, Python (Basic), Zoho Recruit, Zoho Form, Zoho Sign, Claude, ChatGPT, Canva and Microsoft Office.</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row skills-content skills-animation">
-
-          <div class="col-lg-6">
-            <div class="progress">
-              <span class="skill"><span>TypeScript / React</span> <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"><span>SQL / PostgreSQL</span> <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"><span>WordPress/CMS</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="progress">
-              <span class="skill"><span>GitHub / Railway deployment</span> <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"><span>AI-assisted development</span> <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            </div>
-          </div>
-
+        <div class="bd-ch side low" data-from="0.81" data-to="0.91">
+          <h2><small>The</small>Network</h2>
+          <p>Tools that connect to each other, with a single sign-on gateway as the front door.</p>
         </div>
 
+        <a class="bd-ch keep" data-from="0.93" data-to="2" href="#about">
+          <span class="keep-label"><b>Keep</b>exploring</span>
+          <span class="keep-title"><small>01</small>The Person</span>
+          <span class="keep-go">Discover <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <a class="bd-skip" href="#about">Skip <i class="bi bi-arrow-down-short"></i></a>
       </div>
+    </section>
 
-    </section><!-- /Skills Section -->
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>Soft skills: client relationship management, attention to detail, communication, working under deadlines, organization, problem-solving, adaptability, time management and team collaboration.</p>
+    <!-- 01 The Person -->
+    <section id="about" class="person">
+      <div class="panel rise">
+        <h2><small>The</small>Person</h2>
+        <p class="strong">AI Automation &amp; Full-stack Developer.</p>
+        <p>I build websites, manage databases and engineer automated data pipelines using modern AI-assisted development tools. I create and maintain websites and build the full-stack platforms that dispatch teams use every day.</p>
+        <p>My work covers the whole stack: React and TypeScript on the front end, SQL and PostgreSQL for data, and deployment on platforms like Railway and Hostinger.</p>
+        <dl>
+          <div><dt>Name</dt><dd>Howell S. Valeros</dd></div>
+          <div><dt>City</dt><dd>Quezon City, Metro Manila</dd></div>
+          <div><dt>Degree</dt><dd>B.Eng. Technology, Computer Engineering</dd></div>
+          <div><dt>Freelance</dt><dd>Available</dd></div>
+        </dl>
       </div>
+      <figure class="portrait rise">
+        <img src="assets/img/howell-cutout.webp" alt="Howell Valeros" width="1536" height="1536" loading="lazy">
+        <figcaption>
+          <q>Turning data, automation, and technology into smart solutions for a more efficient tomorrow.</q>
+          <span><b>Howell Valeros</b>AI Automation Developer</span>
+        </figcaption>
+      </figure>
+      <ul class="counts rise">
+        <li><b data-to="6">6</b><span>Platforms built for daily operations</span></li>
+        <li><b data-to="4">4</b><span>Tools delivered to a client</span></li>
+        <li><b data-to="2">2</b><span>WordPress websites launched</span></li>
+        <li><b data-to="1">1</b><span>Sign-on gateway connecting the tools</span></li>
+      </ul>
+    </section>
 
-      <div class="container">
-
-        <div class="row">
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Summary</h3>
-
-            <div class="resume-item pb-0">
-              <h4>Howell S. Valeros</h4>
-              <p><em>Full-stack developer with hands-on experience in web application development, database administration and data automation. Experienced in building websites, managing databases and engineering automated data pipelines using modern AI-assisted development tools.</em></p>
-              <ul>
-                <li>Quezon City, Metro Manila</li>
-                <li><a href="tel:+639318002681">0931 800 2681</a> / <a href="tel:+639949583123">0994 958 3123</a></li>
-                <li>howellsayson@gmail.com</li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Bachelor of Engineering Technology, Major in Computer Engineering Technology</h4>
-              <p><em>Technological University of the Philippines</em></p>
-            </div>
-
-            <h3 class="resume-title">Seminars Attended</h3>
-            <div class="resume-item">
-              <h4>Zoholics Manila 2026</h4>
-              <p>Zoho annual user conference on agentic AI and updates across the Zoho One suite.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>AI Automation Developer</h4>
-              <h5>Sept 2025 - Present</h5>
-              <ul>
-                <li>Web Developer: create and maintain company websites using WordPress, handling design, layout and content updates; customize and troubleshoot themes and plugins; monitor site performance and resolve technical issues</li>
-                <li>Full-stack development and automation: design UI/UX in Lovable and build full-stack web applications with TypeScript, React, SQL and PostgreSQL, deployed through GitHub and Railway with AI-assisted coding</li>
-                <li>Design and maintain PostgreSQL databases, including schemas, queries, CRUD operations and migrations; engineer automated data pipelines with validation, reconciliation and quality checks</li>
-                <li>Systems support: primary contact for Zoho Recruit, resolving errors and configuration issues and guiding users</li>
-              </ul>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Resume Section -->
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section light-background">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Portfolio</h2>
-        <p>Everything I have built. Open a card to see what it does and how it is built.</p>
-      </div>
-
-      <div class="container">
-
-        <div class="pw-wrap">
-
-          <ul class="portfolio-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-platform">Platforms</li>
-            <li data-filter=".filter-site">Websites</li>
+    <!-- 02 Experience -->
+    <section id="resume" class="block resume">
+      <h2 class="statement rise">Built across<br>the whole stack.</h2>
+      <div class="cols">
+        <div class="rise">
+          <h3>Experience</h3>
+          <p class="strong">AI Automation Developer<br><span>Sept 2025 - Present</span></p>
+          <ul class="spec">
+            <li><b>Web developer:</b> create and maintain company websites using WordPress, handling design, layout and content updates; customize and troubleshoot themes and plugins.</li>
+            <li><b>Full-stack and automation:</b> design UI/UX in Lovable and build web applications with TypeScript, React, SQL and PostgreSQL, deployed through GitHub and Railway with AI-assisted coding.</li>
+            <li><b>Data:</b> design and maintain PostgreSQL databases and engineer automated data pipelines with validation, reconciliation and quality checks.</li>
+            <li><b>Systems support:</b> primary contact for Zoho Recruit, resolving errors and guiding users.</li>
           </ul>
-          <div class="pw-nav" aria-label="Scroll projects">
-            <button type="button" id="pwPrev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
-            <button type="button" id="pwNext" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
-          </div>
-
-          <div class="pw-track" id="pwTrack">
-
-
-
-
-
-
-
-            <div class="pw-slide portfolio-item filter-platform">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=driver-registry" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/portfolio/driver-registry.svg" alt="Driver Registry" loading="lazy">
-                  <span class="pw-num">01</span>
-                  <span class="pw-badge"><i class="bi bi-layers"></i> Platform</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Data platform</small>
-                  <h3><a href="portfolio-details.html?w=driver-registry">Driver Registry</a></h3>
-                  <p>One trusted record per driver for every tool, synced daily and protected by safety checks.</p>
-                  <div class="pw-chips"><span>TanStack Start</span><span>React</span><span>PostgreSQL</span><span>Docker</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=driver-registry">View details <i class="bi bi-arrow-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-platform">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=send-back-planner" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/portfolio/send-back-planner.svg" alt="Send Back Planner" loading="lazy">
-                  <span class="pw-num">02</span>
-                  <span class="pw-badge"><i class="bi bi-layers"></i> Platform</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Dispatch command center</small>
-                  <h3><a href="portfolio-details.html?w=send-back-planner">Send Back Planner</a></h3>
-                  <p>Prepare, monitor and publish daily send-back plans so every returned package is accounted for.</p>
-                  <div class="pw-chips"><span>TanStack Start</span><span>React</span><span>Recharts</span><span>PostgreSQL</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=send-back-planner">View details <i class="bi bi-arrow-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-platform">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=last-mile-library" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/portfolio/last-mile-library.svg" alt="Last Mile Library" loading="lazy">
-                  <span class="pw-num">03</span>
-                  <span class="pw-badge"><i class="bi bi-layers"></i> Platform</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Interactive SOP library</small>
-                  <h3><a href="portfolio-details.html?w=last-mile-library">Last Mile Library</a></h3>
-                  <p>A digital library where every department is a book and every SOP is a volume you open.</p>
-                  <div class="pw-chips"><span>TanStack Start</span><span>React</span><span>Supabase</span><span>Tailwind</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=last-mile-library">View details <i class="bi bi-arrow-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-platform">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=tgo-ticketing" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/portfolio/tgo-ticketing.svg" alt="TGO Ticketing System" loading="lazy">
-                  <span class="pw-num">04</span>
-                  <span class="pw-badge"><i class="bi bi-layers"></i> Platform</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Ticketing · PWA</small>
-                  <h3><a href="portfolio-details.html?w=tgo-ticketing">TGO Ticketing System</a></h3>
-                  <p>Internal support ticketing that installs on phones as an app.</p>
-                  <div class="pw-chips"><span>TanStack Start</span><span>PWA</span><span>Android TWA</span><span>PostgreSQL</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=tgo-ticketing">View details <i class="bi bi-arrow-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-platform">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=dispatch-coach-central" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/portfolio/dispatch-coach-central.svg" alt="Dispatch Coach Central" loading="lazy">
-                  <span class="pw-num">05</span>
-                  <span class="pw-badge"><i class="bi bi-layers"></i> Platform</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Coaching management</small>
-                  <h3><a href="portfolio-details.html?w=dispatch-coach-central">Dispatch Coach Central</a></h3>
-                  <p>A coaching hub that helps dispatch leads track performance and follow up with the right people.</p>
-                  <div class="pw-chips"><span>TanStack Start</span><span>React</span><span>Tailwind</span><span>PostgreSQL</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=dispatch-coach-central">View details <i class="bi bi-arrow-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-platform">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=workblocks" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/portfolio/workblocks.svg" alt="Workblocks" loading="lazy">
-                  <span class="pw-num">06</span>
-                  <span class="pw-badge"><i class="bi bi-layers"></i> Platform</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Capacity reporting</small>
-                  <h3><a href="portfolio-details.html?w=workblocks">Workblocks</a></h3>
-                  <p>Turns a monthly plan export into a validated snapshot and the weekly capacity report.</p>
-                  <div class="pw-chips"><span>TanStack Start</span><span>React</span><span>PostgreSQL</span><span>Recharts</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=workblocks">View details <i class="bi bi-arrow-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-site">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=tgocorp" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/portfolio/tgocorp.svg" alt="tgocorp.com" loading="lazy">
-                  <span class="pw-num">07</span>
-                  <span class="pw-badge"><i class="bi bi-globe2"></i> Website</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">WordPress website</small>
-                  <h3><a href="portfolio-details.html?w=tgocorp">tgocorp.com</a></h3>
-                  <p>A company website covering who they are, what they do and how to reach them.</p>
-                  <div class="pw-chips"><span>WordPress</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=tgocorp">View details <i class="bi bi-arrow-right"></i></a>
-                    <a class="pw-live" href="https://tgocorp.com/" target="_blank" rel="noopener" aria-label="Open tgocorp.com"><i class="bi bi-box-arrow-up-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-site">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=lastmilesupport" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/portfolio/lastmilesupport.svg" alt="lastmilesupport.com" loading="lazy">
-                  <span class="pw-num">08</span>
-                  <span class="pw-badge"><i class="bi bi-globe2"></i> Website</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">WordPress website</small>
-                  <h3><a href="portfolio-details.html?w=lastmilesupport">lastmilesupport.com</a></h3>
-                  <p>The brand website for Last Mile Support, and the home domain for its internal tools.</p>
-                  <div class="pw-chips"><span>WordPress</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=lastmilesupport">View details <i class="bi bi-arrow-right"></i></a>
-                    <a class="pw-live" href="https://lastmilesupport.com/" target="_blank" rel="noopener" aria-label="Open lastmilesupport.com"><i class="bi bi-box-arrow-up-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-          </div>
-
         </div>
-
+        <div class="rise">
+          <h3>Skills</h3>
+          <ul class="bars">
+            <li style="--v:90%">WordPress / CMS<span>90%</span></li>
+            <li style="--v:85%">TypeScript / React<span>85%</span></li>
+            <li style="--v:85%">AI-assisted development<span>85%</span></li>
+            <li style="--v:80%">SQL / PostgreSQL<span>80%</span></li>
+            <li style="--v:80%">GitHub / Railway deployment<span>80%</span></li>
+          </ul>
+          <p class="note">Also: JavaScript, HTML/CSS, Python (basic), Visual Studio Code, Lovable, Zoho Recruit, Zoho Form, Zoho Sign, Claude, ChatGPT, Canva and Microsoft Office.</p>
+        </div>
+        <div class="rise">
+          <h3>Education</h3>
+          <p class="strong">Bachelor of Engineering Technology, Major in Computer Engineering Technology</p>
+          <p>Technological University of the Philippines</p>
+          <h3>Seminar</h3>
+          <p class="strong">Zoholics Manila 2026</p>
+          <p>Zoho annual user conference on agentic AI and updates across the Zoho One suite.</p>
+          <h3>Soft skills</h3>
+          <p>Client relationship management, attention to detail, communication, working under deadlines, organization, problem-solving, adaptability, time management and team collaboration.</p>
+        </div>
       </div>
+    </section>
 
-    </section><!-- /Portfolio Section -->
+    <!-- 03 The Work -->
+    <section id="portfolio" class="block work">
+      <div class="head rise">
+        <h2><small>The</small>Work</h2>
+        <p>Platforms and websites I have built. Open one to see what it does and how it is built.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="on" data-filter="*">All</button>
+        <button type="button" data-filter="platform">Platforms</button>
+        <button type="button" data-filter="site">Websites</button>
+      </div>
+      <ul class="rows" id="workList"></ul>
+      <img class="peek" id="peek" src="data:," alt="" aria-hidden="true">
+    </section>
 
-    <!-- Client Work Section -->
-    <section id="clients" class="clients portfolio section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Client Work</h2>
+    <!-- 04 Client work -->
+    <section id="clients" class="block clients">
+      <div class="head rise">
+        <h2><small>Client</small>Work</h2>
         <p>Tools I built for my client, ARC+ Design and Construction. Open a project to see its screens.</p>
       </div>
+      <div class="shots" id="clientList"></div>
+    </section>
 
-      <div class="container">
-        <div class="pw-track is-grid" id="pwClients">
-
-            <div class="pw-slide portfolio-item filter-client pw-shot">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=arc-gateway" tabindex="-1" aria-hidden="true">
-                  <img src="ARC%20Photos%20portfolio/arc-gateway.jpg" alt="ARC+ Gateway — Dashboard" class="is-on">
-                  <img src="ARC%20Photos%20portfolio/arc-gateway-2.jpg" alt="ARC+ Gateway — Access requests" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-gateway-3.jpg" alt="ARC+ Gateway — Finance tracker" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-gateway-4.jpg" alt="ARC+ Gateway — Admin console" loading="lazy">
-                  <img class="pw-logo" src="ARC%20Photos%20portfolio/arc-logo.png" alt="ARC+ logo">
-                  <span class="pw-badge"><i class="bi bi-briefcase"></i> Client work</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Client work · Gateway</small>
-                  <h3><a href="portfolio-details.html?w=arc-gateway">ARC+ Gateway</a></h3>
-                  <p>A branded sign-in gateway I built for my client ARC+ Design and Construction.</p>
-                  <div class="pw-chips"><span>Sign-in gateway</span><span>Web app</span><span>Railway</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=arc-gateway">View details <i class="bi bi-arrow-right"></i></a>
-                    <a class="pw-live" href="https://gateway.arcdesignconstructions.com/" target="_blank" rel="noopener" aria-label="Open ARC+ Gateway"><i class="bi bi-box-arrow-up-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-client pw-shot">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=arc-inventory" tabindex="-1" aria-hidden="true">
-                  <img src="ARC%20Photos%20portfolio/arc-inventory.jpg" alt="ARC+ Inventory Tool — Dashboard" class="is-on">
-                  <img src="ARC%20Photos%20portfolio/arc-inventory-2.jpg" alt="ARC+ Inventory Tool — Inventory" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-inventory-3.jpg" alt="ARC+ Inventory Tool — Inventory history" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-inventory-4.jpg" alt="ARC+ Inventory Tool — People" loading="lazy">
-                  <img class="pw-logo" src="ARC%20Photos%20portfolio/arc-logo.png" alt="ARC+ logo">
-                  <span class="pw-badge"><i class="bi bi-briefcase"></i> Client work</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Client work · Inventory</small>
-                  <h3><a href="portfolio-details.html?w=arc-inventory">ARC+ Inventory Tool</a></h3>
-                  <p>An inventory tool I built for my client ARC+ Design and Construction.</p>
-                  <div class="pw-chips"><span>Inventory Tool</span><span>Web app</span><span>Railway</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=arc-inventory">View details <i class="bi bi-arrow-right"></i></a>
-                    <a class="pw-live" href="https://inventory-production-095f388b.up.railway.app/" target="_blank" rel="noopener" aria-label="Open ARC+ Inventory Tool"><i class="bi bi-box-arrow-up-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-client pw-shot">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=arc-procurement" tabindex="-1" aria-hidden="true">
-                  <img src="ARC%20Photos%20portfolio/arc-procurement.jpg" alt="ARC+ Procurement — Dashboard" class="is-on">
-                  <img src="ARC%20Photos%20portfolio/arc-procurement-2.jpg" alt="ARC+ Procurement — Project budget" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-procurement-3.jpg" alt="ARC+ Procurement — Budget requests" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-procurement-4.jpg" alt="ARC+ Procurement — Purchase orders" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-procurement-5.jpg" alt="ARC+ Procurement — Liquidations" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-procurement-6.jpg" alt="ARC+ Procurement — Proposals" loading="lazy">
-                  <img class="pw-logo" src="ARC%20Photos%20portfolio/arc-logo.png" alt="ARC+ logo">
-                  <span class="pw-badge"><i class="bi bi-briefcase"></i> Client work</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Client work · Procurement</small>
-                  <h3><a href="portfolio-details.html?w=arc-procurement">ARC+ Procurement</a></h3>
-                  <p>A tool for procurement and financial transaction documents, built for my client ARC+ Design and Construction.</p>
-                  <div class="pw-chips"><span>Procurement</span><span>Web app</span><span>Railway</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=arc-procurement">View details <i class="bi bi-arrow-right"></i></a>
-                    <a class="pw-live" href="https://procurement-and-financial-transaction-documents-production.up.railway.app/" target="_blank" rel="noopener" aria-label="Open ARC+ Procurement"><i class="bi bi-box-arrow-up-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div class="pw-slide portfolio-item filter-client pw-shot">
-              <article class="pw-card">
-                <a class="pw-cover" href="portfolio-details.html?w=arc-payroll" tabindex="-1" aria-hidden="true">
-                  <img src="ARC%20Photos%20portfolio/arc-payroll.jpg" alt="ARC+ Payroll — Dashboard" class="is-on">
-                  <img src="ARC%20Photos%20portfolio/arc-payroll-2.jpg" alt="ARC+ Payroll — Weekly payroll" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-payroll-3.jpg" alt="ARC+ Payroll — Employees" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-payroll-4.jpg" alt="ARC+ Payroll — Cash advances" loading="lazy">
-                  <img src="ARC%20Photos%20portfolio/arc-payroll-5.jpg" alt="ARC+ Payroll — Payslip" loading="lazy">
-                  <img class="pw-logo" src="ARC%20Photos%20portfolio/arc-logo.png" alt="ARC+ logo">
-                  <span class="pw-badge"><i class="bi bi-briefcase"></i> Client work</span>
-                </a>
-                <div class="pw-body">
-                  <small class="pw-kind">Client work · Payroll</small>
-                  <h3><a href="portfolio-details.html?w=arc-payroll">ARC+ Payroll</a></h3>
-                  <p>A payroll tool I built for my client ARC+ Design and Construction.</p>
-                  <div class="pw-chips"><span>Payroll</span><span>Web app</span><span>Railway</span></div>
-                  <div class="pw-foot">
-                    <a class="pw-more" href="portfolio-details.html?w=arc-payroll">View details <i class="bi bi-arrow-right"></i></a>
-                    <a class="pw-live" href="https://payroll-production-880d009f.up.railway.app/" target="_blank" rel="noopener" aria-label="Open ARC+ Payroll"><i class="bi bi-box-arrow-up-right"></i></a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-        </div>
-      </div>
-
-    </section><!-- /Client Work Section -->
-
-    <!-- Services Section -->
-    <section id="services" class="services section light-background">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Services</h2>
+    <!-- 05 Services -->
+    <section id="services" class="block services">
+      <div class="head rise">
+        <h2><small>My</small>Services</h2>
         <p>What I can build for you.</p>
       </div>
+      <ul class="rows plain">
+        <li class="rise"><h3>AI Agents &amp; Automation</h3><p>Assistants and pipelines that take repetitive work off your team, with guardrails and cost control.</p><i class="bi bi-robot"></i></li>
+        <li class="rise"><h3>Internal Platforms</h3><p>Dashboards, planners, registries and portals with roles, audit trails and single sign-on.</p><i class="bi bi-window-stack"></i></li>
+        <li class="rise"><h3>Data &amp; Integrations</h3><p>Safe, validated imports and syncs: held when something looks wrong, applied when it is right.</p><i class="bi bi-database-check"></i></li>
+        <li class="rise"><h3>WordPress Websites</h3><p>Company and brand websites, designed, launched and maintained.</p><i class="bi bi-wordpress"></i></li>
+        <li class="rise"><h3>PWAs &amp; Mobile</h3><p>Installable apps that feel native on phones, including Android packaging.</p><i class="bi bi-phone"></i></li>
+        <li class="rise"><h3>Deploy &amp; Operate</h3><p>Docker and Railway deployments with health checks, so tools stay up.</p><i class="bi bi-cloud-check"></i></li>
+      </ul>
+    </section>
 
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon flex-shrink-0"><i class="bi bi-robot"></i></div>
-            <div>
-              <h4 class="title">AI Agents &amp; Automation</h4>
-              <p class="description">Assistants and pipelines that take repetitive work off your team, with guardrails and cost control.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon flex-shrink-0"><i class="bi bi-window-stack"></i></div>
-            <div>
-              <h4 class="title">Internal Platforms</h4>
-              <p class="description">Dashboards, planners, registries and portals with roles, audit trails and single sign-on.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon flex-shrink-0"><i class="bi bi-database-check"></i></div>
-            <div>
-              <h4 class="title">Data &amp; Integrations</h4>
-              <p class="description">Safe, validated imports and syncs: held when something looks wrong, applied when it is right.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon flex-shrink-0"><i class="bi bi-wordpress"></i></div>
-            <div>
-              <h4 class="title">WordPress Websites</h4>
-              <p class="description">Company and brand websites, designed, launched and maintained.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon flex-shrink-0"><i class="bi bi-phone"></i></div>
-            <div>
-              <h4 class="title">PWAs &amp; Mobile</h4>
-              <p class="description">Installable apps that feel native on phones, including Android packaging.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon flex-shrink-0"><i class="bi bi-cloud-check"></i></div>
-            <div>
-              <h4 class="title">Deploy &amp; Operate</h4>
-              <p class="description">Docker and Railway deployments with health checks, so tools stay up.</p>
-            </div>
-          </div>
-
-        </div>
-
+    <!-- 06 Contact -->
+    <section id="contact" class="block contact">
+      <div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <h2 class="statement rise">Let's build<br>the next floor.</h2>
+      <div class="contact-grid">
+        <ul class="reach rise">
+          <li><span>Email</span><a href="mailto:howellsayson@gmail.com">howellsayson@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+639318002681">0931 800 2681</a><a href="tel:+639949583123">0994 958 3123</a></li>
+          <li><span>Location</span>Quezon City, Metro Manila</li>
+          <li><span>Availability</span>Open to projects and opportunities</li>
+        </ul>
+        <form id="form" class="rise">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+          <label class="wide">Subject<input name="subject" required></label>
+          <label class="wide">Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Send message <i class="bi bi-arrow-right"></i></button>
+        </form>
       </div>
-
-    </section><!-- /Services Section -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Have a project in mind? Send me a message.</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-5">
-
-            <div class="info-wrap">
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="100">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Location</h3>
-                  <p>Quezon City, Metro Manila</p>
-                </div>
-              </div>
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="150">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email</h3>
-                  <p><a href="mailto:howellsayson@gmail.com">howellsayson@gmail.com</a></p>
-                </div>
-              </div>
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                <i class="bi bi-telephone flex-shrink-0"></i>
-                <div>
-                  <h3>Phone</h3>
-                  <p><a href="tel:+639318002681">0931 800 2681</a><br><a href="tel:+639949583123">0994 958 3123</a></p>
-                </div>
-              </div>
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                <i class="bi bi-check2-circle flex-shrink-0"></i>
-                <div>
-                  <h3>Availability</h3>
-                  <p>Open to projects and opportunities</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-7">
-            <form id="form" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              <div class="row gy-4">
-
-                <div class="col-md-6">
-                  <label for="name-field" class="pb-2">Your Name</label>
-                  <input type="text" name="name" id="name-field" class="form-control" required="">
-                </div>
-
-                <div class="col-md-6">
-                  <label for="email-field" class="pb-2">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email-field" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="subject-field" class="pb-2">Subject</label>
-                  <input type="text" class="form-control" name="subject" id="subject-field" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="message-field" class="pb-2">Message</label>
-                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <button type="submit">Send Message</button>
-                </div>
-
-              </div>
-            </form>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Contact Section -->
+    </section>
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span id="year"></span> <strong class="px-1 sitename">Howell Valeros</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-      </div>
-    </div>
-
+  <footer class="foot">
+    <p>© <span id="year"></span> Howell Valeros. All rights reserved.</p>
+    <a href="#home">Back to top <i class="bi bi-arrow-up"></i></a>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
   <script src="assets/js/works.js"></script>
-  <script src="assets/js/custom.js"></script>
-  <script src="assets/js/main.js"></script>
-
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/build.js"></script>
 </body>
 
 </html>
