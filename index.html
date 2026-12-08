@@ -6,12 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Howell Valeros — AI Automation Developer</title>
   <meta name="description" content="Portfolio of Howell Valeros, an AI automation developer in Quezon City, Metro Manila: automation, internal web platforms and data pipelines.">
-  <meta name="theme-color" content="#02060c">
+  <meta name="theme-color" content="#0a111b">
   <link rel="icon" href="data:,">
   <script>document.documentElement.classList.add('js')</script>
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
   <link href="assets/css/site.css" rel="stylesheet">
 </head>
@@ -19,225 +19,126 @@
 <body>
 
   <header class="top">
-    <a class="logo" href="#home" aria-label="Howell Valeros, home">
-      <svg viewBox="0 0 108 52" aria-hidden="true">
-        <path d="M4 6h9v15h15V6h9v40h-9V30H13v16H4z" fill="#fff"/>
-        <path d="M44 6h11l11 27L77 6h11L72 46H60z" fill="#149ddd"/>
-        <path d="M82 24l8 9 14-17" fill="none" stroke="#5cc6f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </a>
-    <div class="top-right">
-      <a class="top-link" href="assets/Howell-Valeros-CV.pdf" download="Howell-Valeros-CV.pdf">Download CV</a>
-      <a class="top-link" href="#contact">Contact</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><small>Menu</small></button>
+    <div class="wrap">
+      <a class="logo" href="#home">Howell Valeros</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i class="bi bi-list"></i></button>
+      <nav id="menu" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="btn small">Contact me</a>
+      </nav>
     </div>
   </header>
 
-  <nav class="menu" id="menu" aria-label="Sections">
-    <a href="#home"><small>00</small>Home</a>
-    <a href="#about"><small>01</small>The Person</a>
-    <a href="#resume"><small>02</small>Experience</a>
-    <a href="#portfolio"><small>03</small>The Work</a>
-    <a href="#clients"><small>04</small>Client Work</a>
-    <a href="#services"><small>05</small>Services</a>
-    <a href="#contact"><small>06</small>Contact</a>
-  </nav>
-
   <main>
-
-    <!-- Opening: scrolling raises a tower, one floor per project -->
-    <section id="home" class="build">
-      <div class="bd-stage">
-        <canvas aria-hidden="true"></canvas>
-
-        <div class="bd-ch hero on" data-from="0" data-to="0.07">
-          <p class="over">AI Automation Developer</p>
-          <h1>Howell Valeros</h1>
-          <div class="hero-row">
-            <p class="hint"><b>Scroll down</b>to raise the tower</p>
-            <div>
-              <p class="lead">I build AI automation and web platforms that take repetitive work off a team. Every floor of this tower is something I have built.</p>
-              <div class="actions">
-                <a class="btn" href="#portfolio">View my work <i class="bi bi-arrow-right"></i></a>
-                <a class="btn ghost" href="assets/Howell-Valeros-CV.pdf" download="Howell-Valeros-CV.pdf">Download CV <i class="bi bi-download"></i></a>
-              </div>
-            </div>
-          </div>
+    <section id="home" class="hero wrap">
+      <div>
+        <p class="eyebrow">AI Automation Developer</p>
+        <h1>Hi, I'm Howell Valeros.</h1>
+        <p class="lead">I build AI automation and web platforms that take repetitive work off your team.</p>
+        <div class="actions">
+          <a class="btn" href="#work">View my work</a>
+          <a class="btn ghost" href="assets/Howell-Valeros-CV.pdf" download="Howell-Valeros-CV.pdf"><i class="bi bi-download"></i> Download CV</a>
         </div>
-
-        <div class="bd-ch side right" data-from="0.085" data-to="0.165">
-          <h2><small>The</small>Foundation</h2>
-          <p>TypeScript and React on top, SQL and PostgreSQL underneath, shipped through GitHub and Railway.</p>
-        </div>
-
-        <article class="bd-card">
-          <span class="bd-floor"></span>
-          <img src="data:," alt="">
-          <small></small>
-          <h3></h3>
-          <p></p>
-          <a class="btn" href="#portfolio">View details <i class="bi bi-arrow-right"></i></a>
-        </article>
-
-        <div class="bd-ch high center" data-from="0.69" data-to="0.795">
-          <h2><small>The screens</small>Client Portfolio</h2>
-          <p>Tools built for ARC+ Design and Construction.</p>
-        </div>
-        <div class="bd-strip" aria-hidden="true"><div></div></div>
-
-        <div class="bd-ch side low" data-from="0.81" data-to="0.91">
-          <h2><small>The</small>Network</h2>
-          <p>Tools that connect to each other, with a single sign-on gateway as the front door.</p>
-        </div>
-
-        <a class="bd-ch keep" data-from="0.93" data-to="2" href="#about">
-          <span class="keep-label"><b>Keep</b>exploring</span>
-          <span class="keep-title"><small>01</small>The Person</span>
-          <span class="keep-go">Discover <i class="bi bi-arrow-right"></i></span>
-        </a>
-
-        <a class="bd-skip" href="#about">Skip <i class="bi bi-arrow-down-short"></i></a>
+        <p class="meta"><span><i class="bi bi-geo-alt"></i> Quezon City, Metro Manila</span><span class="open"><i></i> Open to projects</span></p>
       </div>
+      <div class="photo"><img src="assets/img/howell-cutout.webp" alt="Howell Valeros" width="1536" height="1536"></div>
     </section>
 
-    <!-- 01 The Person -->
-    <section id="about" class="person">
-      <div class="panel rise">
-        <h2><small>The</small>Person</h2>
-        <p class="strong">AI Automation &amp; Full-stack Developer.</p>
-        <p>I build websites, manage databases and engineer automated data pipelines using modern AI-assisted development tools. I create and maintain websites and build the full-stack platforms that dispatch teams use every day.</p>
-        <p>My work covers the whole stack: React and TypeScript on the front end, SQL and PostgreSQL for data, and deployment on platforms like Railway and Hostinger.</p>
-        <dl>
-          <div><dt>Name</dt><dd>Howell S. Valeros</dd></div>
-          <div><dt>City</dt><dd>Quezon City, Metro Manila</dd></div>
-          <div><dt>Degree</dt><dd>B.Eng. Technology, Computer Engineering</dd></div>
-          <div><dt>Freelance</dt><dd>Available</dd></div>
-        </dl>
+    <section id="work" class="section wrap">
+      <div class="head">
+        <h2>My work</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="on" data-filter="*">All</button>
+          <button type="button" data-filter="client">Client work</button>
+          <button type="button" data-filter="platform">Platforms</button>
+          <button type="button" data-filter="site">Websites</button>
+        </div>
       </div>
-      <figure class="portrait rise">
-        <img src="assets/img/howell-cutout.webp" alt="Howell Valeros" width="1536" height="1536" loading="lazy">
-        <figcaption>
-          <q>Turning data, automation, and technology into smart solutions for a more efficient tomorrow.</q>
-          <span><b>Howell Valeros</b>AI Automation Developer</span>
-        </figcaption>
-      </figure>
-      <ul class="counts rise">
-        <li><b data-to="6">6</b><span>Platforms built for daily operations</span></li>
-        <li><b data-to="4">4</b><span>Tools delivered to a client</span></li>
-        <li><b data-to="2">2</b><span>WordPress websites launched</span></li>
-        <li><b data-to="1">1</b><span>Sign-on gateway connecting the tools</span></li>
+      <ul class="cards" id="workList"></ul>
+    </section>
+
+    <section id="about" class="section wrap">
+      <div class="head"><h2>About me</h2></div>
+      <div class="two">
+        <div class="fade">
+          <p>I build websites, manage databases and engineer automated data pipelines using modern AI-assisted development tools. I create and maintain websites and build the full-stack platforms that dispatch teams use every day.</p>
+          <p>My work covers the whole stack: React and TypeScript on the front end, SQL and PostgreSQL for data, and deployment on platforms like Railway and Hostinger.</p>
+        </div>
+        <ul class="counts fade">
+          <li><b>6</b>Platforms built</li>
+          <li><b>4</b>Client tools delivered</li>
+          <li><b>2</b>Websites launched</li>
+          <li><b>1</b>Single sign-on gateway</li>
+        </ul>
+      </div>
+      <ul class="services">
+          <li class="fade"><i class="bi bi-robot"></i><h3>AI agents and automation</h3><p>Assistants and pipelines that take repetitive work off your team, with guardrails and cost control.</p></li>
+          <li class="fade"><i class="bi bi-window-stack"></i><h3>Internal platforms</h3><p>Dashboards, planners, registries and portals with roles, audit trails and single sign-on.</p></li>
+          <li class="fade"><i class="bi bi-database-check"></i><h3>Data and integrations</h3><p>Safe, validated imports and syncs: held when something looks wrong, applied when it is right.</p></li>
+          <li class="fade"><i class="bi bi-wordpress"></i><h3>WordPress websites</h3><p>Company and brand websites, designed, launched and maintained.</p></li>
+          <li class="fade"><i class="bi bi-phone"></i><h3>PWAs and mobile</h3><p>Installable apps that feel native on phones, including Android packaging.</p></li>
+          <li class="fade"><i class="bi bi-cloud-check"></i><h3>Deploy and operate</h3><p>Docker and Railway deployments with health checks, so tools stay up.</p></li>
       </ul>
     </section>
 
-    <!-- 02 Experience -->
-    <section id="resume" class="block resume">
-      <h2 class="statement rise">Built across<br>the whole stack.</h2>
-      <div class="cols">
-        <div class="rise">
-          <h3>Experience</h3>
-          <p class="strong">AI Automation Developer<br><span>Sept 2025 - Present</span></p>
-          <ul class="spec">
-            <li><b>Web developer:</b> create and maintain company websites using WordPress, handling design, layout and content updates; customize and troubleshoot themes and plugins.</li>
-            <li><b>Full-stack and automation:</b> design UI/UX in Lovable and build web applications with TypeScript, React, SQL and PostgreSQL, deployed through GitHub and Railway with AI-assisted coding.</li>
-            <li><b>Data:</b> design and maintain PostgreSQL databases and engineer automated data pipelines with validation, reconciliation and quality checks.</li>
-            <li><b>Systems support:</b> primary contact for Zoho Recruit, resolving errors and guiding users.</li>
+    <section id="experience" class="section wrap">
+      <div class="head"><h2>Experience</h2></div>
+      <div class="two">
+        <div class="fade">
+          <h3>AI Automation Developer</h3>
+          <p class="dim">Sept 2025 - Present</p>
+          <ul class="list">
+            <li>Create and maintain company websites using WordPress, handling design, layout, content, themes and plugins.</li>
+            <li>Design UI/UX in Lovable and build web applications with TypeScript, React, SQL and PostgreSQL, deployed through GitHub and Railway with AI-assisted coding.</li>
+            <li>Design and maintain PostgreSQL databases and engineer automated data pipelines with validation, reconciliation and quality checks.</li>
+            <li>Primary contact for Zoho Recruit, resolving errors and guiding users.</li>
           </ul>
-        </div>
-        <div class="rise">
-          <h3>Skills</h3>
-          <ul class="bars">
-            <li style="--v:90%">WordPress / CMS<span>90%</span></li>
-            <li style="--v:85%">TypeScript / React<span>85%</span></li>
-            <li style="--v:85%">AI-assisted development<span>85%</span></li>
-            <li style="--v:80%">SQL / PostgreSQL<span>80%</span></li>
-            <li style="--v:80%">GitHub / Railway deployment<span>80%</span></li>
-          </ul>
-          <p class="note">Also: JavaScript, HTML/CSS, Python (basic), Visual Studio Code, Lovable, Zoho Recruit, Zoho Form, Zoho Sign, Claude, ChatGPT, Canva and Microsoft Office.</p>
-        </div>
-        <div class="rise">
           <h3>Education</h3>
-          <p class="strong">Bachelor of Engineering Technology, Major in Computer Engineering Technology</p>
-          <p>Technological University of the Philippines</p>
+          <p>Bachelor of Engineering Technology, Major in Computer Engineering Technology<br><span class="dim">Technological University of the Philippines</span></p>
           <h3>Seminar</h3>
-          <p class="strong">Zoholics Manila 2026</p>
-          <p>Zoho annual user conference on agentic AI and updates across the Zoho One suite.</p>
+          <p>Zoholics Manila 2026<br><span class="dim">Zoho annual user conference on agentic AI and the Zoho One suite.</span></p>
+        </div>
+        <div class="fade">
+          <h3>Skills</h3>
+          <ul class="chips">
+            <li>TypeScript</li><li>React</li><li>JavaScript</li><li>HTML/CSS</li><li>SQL</li><li>PostgreSQL</li><li>Python (basic)</li><li>WordPress</li><li>GitHub</li><li>Railway</li><li>Visual Studio Code</li><li>Lovable</li><li>Claude</li><li>ChatGPT</li><li>Zoho Recruit</li><li>Zoho Form</li><li>Zoho Sign</li><li>Canva</li><li>Microsoft Office</li>
+          </ul>
           <h3>Soft skills</h3>
           <p>Client relationship management, attention to detail, communication, working under deadlines, organization, problem-solving, adaptability, time management and team collaboration.</p>
         </div>
       </div>
     </section>
 
-    <!-- 03 The Work -->
-    <section id="portfolio" class="block work">
-      <div class="head rise">
-        <h2><small>The</small>Work</h2>
-        <p>Platforms and websites I have built. Open one to see what it does and how it is built.</p>
-      </div>
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button type="button" class="on" data-filter="*">All</button>
-        <button type="button" data-filter="platform">Platforms</button>
-        <button type="button" data-filter="site">Websites</button>
-      </div>
-      <ul class="rows" id="workList"></ul>
-      <img class="peek" id="peek" src="data:," alt="" aria-hidden="true">
-    </section>
-
-    <!-- 04 Client work -->
-    <section id="clients" class="block clients">
-      <div class="head rise">
-        <h2><small>Client</small>Work</h2>
-        <p>Tools I built for my client, ARC+ Design and Construction. Open a project to see its screens.</p>
-      </div>
-      <div class="shots" id="clientList"></div>
-    </section>
-
-    <!-- 05 Services -->
-    <section id="services" class="block services">
-      <div class="head rise">
-        <h2><small>My</small>Services</h2>
-        <p>What I can build for you.</p>
-      </div>
-      <ul class="rows plain">
-        <li class="rise"><h3>AI Agents &amp; Automation</h3><p>Assistants and pipelines that take repetitive work off your team, with guardrails and cost control.</p><i class="bi bi-robot"></i></li>
-        <li class="rise"><h3>Internal Platforms</h3><p>Dashboards, planners, registries and portals with roles, audit trails and single sign-on.</p><i class="bi bi-window-stack"></i></li>
-        <li class="rise"><h3>Data &amp; Integrations</h3><p>Safe, validated imports and syncs: held when something looks wrong, applied when it is right.</p><i class="bi bi-database-check"></i></li>
-        <li class="rise"><h3>WordPress Websites</h3><p>Company and brand websites, designed, launched and maintained.</p><i class="bi bi-wordpress"></i></li>
-        <li class="rise"><h3>PWAs &amp; Mobile</h3><p>Installable apps that feel native on phones, including Android packaging.</p><i class="bi bi-phone"></i></li>
-        <li class="rise"><h3>Deploy &amp; Operate</h3><p>Docker and Railway deployments with health checks, so tools stay up.</p><i class="bi bi-cloud-check"></i></li>
-      </ul>
-    </section>
-
-    <!-- 06 Contact -->
-    <section id="contact" class="block contact">
-      <h2 class="statement rise">Let's build<br>the next floor.</h2>
-      <div class="contact-grid">
-        <ul class="reach rise">
-          <li><span>Email</span><a href="mailto:howellsayson@gmail.com">howellsayson@gmail.com</a></li>
-          <li><span>Phone</span><a href="tel:+639318002681">0931 800 2681</a><a href="tel:+639949583123">0994 958 3123</a></li>
-          <li><span>Location</span>Quezon City, Metro Manila</li>
-          <li><span>Availability</span>Open to projects and opportunities</li>
+    <section id="contact" class="section wrap">
+      <div class="head"><h2>Let's work together</h2></div>
+      <div class="two">
+        <ul class="reach fade">
+          <li><i class="bi bi-envelope"></i><a href="mailto:howellsayson@gmail.com">howellsayson@gmail.com</a></li>
+          <li><i class="bi bi-telephone"></i><span><a href="tel:+639318002681">0931 800 2681</a><br><a href="tel:+639949583123">0994 958 3123</a></span></li>
+          <li><i class="bi bi-geo-alt"></i>Quezon City, Metro Manila</li>
         </ul>
-        <form id="form" class="rise">
+        <form id="form" class="fade">
           <label>Your name<input name="name" required autocomplete="name"></label>
           <label>Your email<input type="email" name="email" required autocomplete="email"></label>
           <label class="wide">Subject<input name="subject" required></label>
           <label class="wide">Message<textarea name="message" rows="5" required></textarea></label>
-          <button class="btn" type="submit">Send message <i class="bi bi-arrow-right"></i></button>
+          <button class="btn" type="submit">Send message</button>
         </form>
       </div>
     </section>
-
   </main>
 
   <footer class="foot">
-    <p>© <span id="year"></span> Howell Valeros. All rights reserved.</p>
-    <a href="#home">Back to top <i class="bi bi-arrow-up"></i></a>
+    <div class="wrap">
+      <p>© <span id="year"></span> Howell Valeros</p>
+      <a href="#">Back to top <i class="bi bi-arrow-up"></i></a>
+    </div>
   </footer>
 
   <script src="assets/js/works.js"></script>
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/build.js"></script>
-  <script src="assets/js/flow.js"></script>
 </body>
 
 </html>

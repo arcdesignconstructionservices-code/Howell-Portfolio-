@@ -6,50 +6,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Project — Howell Valeros</title>
   <meta name="description" content="Portfolio of Howell Valeros, an AI automation developer in Quezon City, Metro Manila: automation, internal web platforms and data pipelines.">
-  <meta name="theme-color" content="#02060c">
+  <meta name="theme-color" content="#0a111b">
   <link rel="icon" href="data:,">
   <script>document.documentElement.classList.add('js')</script>
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
   <link href="assets/css/site.css" rel="stylesheet">
 </head>
 
 <body>
 
-  <header class="top solid">
-    <a class="logo" href="index.html#home" aria-label="Howell Valeros, home">
-      <svg viewBox="0 0 108 52" aria-hidden="true">
-        <path d="M4 6h9v15h15V6h9v40h-9V30H13v16H4z" fill="#fff"/>
-        <path d="M44 6h11l11 27L77 6h11L72 46H60z" fill="#149ddd"/>
-        <path d="M82 24l8 9 14-17" fill="none" stroke="#5cc6f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </a>
-    <div class="top-right">
-      <a class="top-link" href="assets/Howell-Valeros-CV.pdf" download="Howell-Valeros-CV.pdf">Download CV</a>
-      <a class="top-link" href="index.html#contact">Contact</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><small>Menu</small></button>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html#home">Howell Valeros</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i class="bi bi-list"></i></button>
+      <nav id="menu" aria-label="Sections">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact" class="btn small">Contact me</a>
+      </nav>
     </div>
   </header>
 
-  <nav class="menu" id="menu" aria-label="Sections">
-    <a href="index.html#home"><small>00</small>Home</a>
-    <a href="index.html#about"><small>01</small>The Person</a>
-    <a href="index.html#resume"><small>02</small>Experience</a>
-    <a href="index.html#portfolio"><small>03</small>The Work</a>
-    <a href="index.html#clients"><small>04</small>Client Work</a>
-    <a href="index.html#services"><small>05</small>Services</a>
-    <a href="index.html#contact"><small>06</small>Contact</a>
-  </nav>
-
   <main>
-    <div class="pd-head">
+    <div class="pd-head wrap">
       <small id="dHeadKind">Portfolio</small>
       <h1 id="dHead">Project details</h1>
     </div>
 
-    <section class="pd-grid">
+    <section class="pd-grid wrap">
       <div class="pd-main">
         <div class="pd-media" id="dMedia">
           <img id="dImg" src="data:," alt="">
@@ -72,16 +60,19 @@
           <div class="pd-stack"><dt>Stack</dt><dd id="dStack"></dd></div>
         </dl>
         <a id="dUrl" class="btn" href="#" target="_blank" rel="noopener" hidden>Visit live project <i class="bi bi-box-arrow-up-right"></i></a>
-        <a class="btn ghost" href="index.html#portfolio"><i class="bi bi-arrow-left"></i> Back to the work</a>
+        <a class="btn ghost" href="index.html#work"><i class="bi bi-arrow-left"></i> Back to my work</a>
       </aside>
     </section>
 
-    <nav class="pd-nav" id="dNav" aria-label="More projects"></nav>
+    <nav class="pd-nav wrap" id="dNav" aria-label="More projects"></nav>
   </main>
 
+
   <footer class="foot">
-    <p>© <span id="year"></span> Howell Valeros. All rights reserved.</p>
-    <a href="index.html">Home <i class="bi bi-arrow-right"></i></a>
+    <div class="wrap">
+      <p>© <span id="year"></span> Howell Valeros</p>
+      <a href="index.html">Home <i class="bi bi-arrow-right"></i></a>
+    </div>
   </footer>
 
   <script src="assets/js/works.js"></script>
