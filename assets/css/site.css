@@ -275,12 +275,15 @@ form .btn { justify-self: start; }
 .flow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 0; }
 .flow3d .build, .flow3d main > section:not(.build), .flow3d .foot { position: relative; z-index: 1; }
 .flow3d .block { padding-top: 0; }
+.band { display: none; }
+.flow3d .band { display: block; grid-column: 1 / -1; height: 70vh; }
 .flow3d .head { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: 96vh; margin-bottom: 0; text-shadow: 0 0 22px var(--bg); }
 .flow3d .head p { max-width: 38ch; }
 .flow3d .block > .statement { display: flex; align-items: center; min-height: 96vh; margin-bottom: 0; text-shadow: 0 0 22px var(--bg); }
 .flow3d .contact > .statement { min-height: 88vh; }
 @media (max-width: 860px) {
-  .flow3d .head, .flow3d .block > .statement { min-height: 78vh; }
+  .flow3d .head, .flow3d .block > .statement { min-height: 86vh; justify-content: flex-start; align-items: flex-start; flex-direction: column; padding-top: 110px; }
+  .flow3d .band { height: 50vh; }
 }
 
 /* Content swinging in from the sides must not widen the page */

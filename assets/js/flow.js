@@ -1,9 +1,10 @@
-/* One set of 3D blocks lives behind the page below the tower and rebuilds itself for each section. */
+/* 3D blocks that rebuild themselves for each section. They stay inside the opening screen of a section, never behind its text. */
 (function flow() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || innerHeight < 520) return;
   const home = document.getElementById('home');
-  const sections = ['about', 'resume', 'portfolio', 'clients', 'services', 'contact'].map(id => document.getElementById(id));
-  if (!home || sections.some(s => !s)) return;
+  // The text-free (or title-only) screen of each section, one per shape
+  const stages = ['#about .band', '#resume .statement', '#portfolio .head', '#clients .head', '#services .head', '#contact .statement'].map(q => document.querySelector(q));
+  if (!home || stages.some(s => !s)) return;
   document.body.classList.add('flow3d');
 
   const canvas = document.createElement('canvas');
@@ -25,7 +26,7 @@
     { yaw: -0.55, pitch: 0.42, dist: 30, x: 0.5, get: t => make(i => {
       const lane = i % 3, u = ((i / N) * 3 + t * 0.035) % 1;
       const x = lerp(-17, 17, u), done = x > 0 ? 1 : 0;
-      return box(x, Math.sin(x * 0.28 + lane * 2) * 1.6 - 5, (lane - 1) * 4.5, 1.1, 0.5 + done * 0.5, 1.1, done);
+      return box(x, Math.sin(x * 0.28 + lane * 2) * 1.6, (lane - 1) * 4.5, 1.1, 0.5 + done * 0.5, 1.1, done);
     }) },
     // Experience: the whole stack, layer by layer
     { yaw: -0.7, pitch: 0.42, dist: 27, x: 0.72, labels: ['GitHub · Railway', 'SQL · PostgreSQL', 'TypeScript · React', 'AI automation'], get: t => make(i => {
@@ -102,44 +103,43 @@
       lerp(a.w, b.w, t), lerp(a.h, b.h, t), lerp(a.d, b.d, t), lerp(a.blue, b.blue, t));
   });
 
-  let time = 0, last = performance.now(), smooth = 0;
+  let time = 0, last = performance.now(), smooth = 0, shown = -1;
   const frame = now => {
     requestAnimationFrame(frame);
     const dt = Math.min((now - last) / 1000, 0.05);
     last = now;
     const vh = innerHeight;
-    // Hidden while the tower is on screen
-    const enter = clamp((vh * 0.9 - home.getBoundingClientRect().bottom) / (vh * 0.6));
-    canvas.style.opacity = enter;
-    if (!enter) return;
+    // Which opening screen is in view, and how much of it
+    let s = -1, rect, most = 0;
+    stages.forEach((el, n) => {
+      const r = el.getBoundingClientRect(), seen = Math.min(r.bottom, vh) - Math.max(r.top, 0);
+      if (seen > most) { most = seen; s = n; rect = r; }
+    });
+    canvas.style.opacity = s < 0 ? 0 : 1;
+    if (s < 0) return;
     if (canvas.clientWidth !== w || canvas.clientHeight !== h) size();
     time += dt;
 
-    // Where we are: section number, plus how far the next one has come into view
-    const rects = sections.map(s => s.getBoundingClientRect());
-    let at = 0;
-    for (let i = 1; i < rects.length; i++) at += clamp((vh - rects[i].top) / (vh * 0.95));
-    smooth += (at - smooth) * Math.min(dt * 6, 1);
-    const i = Math.min(Math.floor(smooth), shapes.length - 2), m = clamp(smooth - i);
-    const a = shapes[i], b = shapes[i + 1], e = ease(m);
-
-    // Bright while a title or a change is on screen, faint behind text
-    const here = Math.min(Math.round(smooth), rects.length - 1);
-    const read = clamp((-rects[here].top - vh * 0.3) / (vh * 0.5));
-    const changing = Math.sin(m * Math.PI);
+    // As a screen scrolls in, the blocks leave the previous shape and build this one
+    const arriving = clamp((vh - rect.top) / (vh * 0.9));
+    if (s !== shown) { shown = s; smooth = arriving; }
+    smooth += (arriving - smooth) * Math.min(dt * 6, 1);
+    const i = Math.max(s - 1, 0), m = s ? clamp(smooth) : 1;
+    const a = shapes[i], b = shapes[s], e = ease(m);
+    const changing = s ? Math.sin(m * Math.PI) : 0;
     const narrow = w < 860;
-    const strength = Math.max(lerp(1, 0.2, read), changing * 0.55) * (narrow ? 0.55 : 1) * (here === 0 ? 0.6 : 1);
+    const strength = narrow ? 0.8 : 1;
 
-    const landed = clamp(-rects[5].top / (vh * 0.8) + 0.25);
+    const landed = clamp((vh * 0.7 - rect.top) / (vh * 0.7));
     const blocks = blend(a.get(time, landed), b.get(time, landed), m);
     const yaw = lerp(a.yaw, b.yaw, e) + Math.sin(time * 0.17) * 0.14 + pointer.x * 0.25 + changing * 0.5;
     const pitch = lerp(a.pitch, b.pitch, e) + pointer.y * 0.1;
     cam = {
       cy: Math.cos(yaw), sy: Math.sin(yaw), cp: Math.cos(pitch), sp: Math.sin(pitch),
       dist: lerp(a.dist, b.dist, e) - changing * 5,
-      f: Math.min(w * (narrow ? 1.6 : 1), h * 1.6) * 0.95,
+      f: Math.min(w * (narrow ? 1.25 : 1), Math.max(rect.height, vh * 0.75) * 1.5) * 0.92,
       ox: w * (narrow ? 0.5 : lerp(a.x, b.x, e)),
-      oy: h * 0.52,
+      oy: rect.top + rect.height * (narrow && s ? 0.68 : 0.52),
     };
 
     ctx.clearRect(0, 0, w, h);
@@ -191,8 +191,14 @@
         ctx.fillText(text, x, p[1] + 5);
       });
     }
-    ctx.globalCompositeOperation = 'source-over';
+    // Nothing is drawn outside this screen; the edges fade so there is no hard cut
+    ctx.globalCompositeOperation = 'destination-in';
     ctx.globalAlpha = 1;
+    const fade = ctx.createLinearGradient(0, rect.top, 0, rect.bottom);
+    [[0, 0], [0.14, 1], [0.86, 1], [1, 0]].forEach(([at, alpha]) => fade.addColorStop(at, `rgba(0, 0, 0, ${alpha})`));
+    ctx.fillStyle = fade;
+    ctx.fillRect(0, 0, w, h);
+    ctx.globalCompositeOperation = 'source-over';
   };
   requestAnimationFrame(frame);
 })();
